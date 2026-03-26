@@ -1,0 +1,4 @@
+I am store data into data.txt file/nHello i am append Sync../nHello i am append Sync..
+Hello i am append Sync..
+11:21:52 AM Hello i am append Sync..
+11:22:28 AM Hello i am append Sync..

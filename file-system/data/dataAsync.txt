@@ -1,0 +1,6 @@
+Async data store into the file
+Hello i am Async.
+11:21:53 AM Hello i am Async.
+11:22:29 AM Hello i am Async.some data
+
+some datasome data
