@@ -1,0 +1,17 @@
+{
+  "name": "operating-system",
+  "version": "1.0.0",
+  "description": "This is a os module notes of nodejs,complate guide basic to pro.",
+  "keywords": [
+    "os",
+    "(operating-system)"
+  ],
+  "license": "MIT",
+  "author": "CodPro Sui",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start":"node index"
+  }
+}

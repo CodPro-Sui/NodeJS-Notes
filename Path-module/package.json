@@ -1,0 +1,14 @@
+{
+  "name": "path-module",
+  "version": "1.0.0",
+  "description": "this is a simple path module of node js",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start":"node index"
+  },
+  "keywords": [],
+  "author": "CodPro Sui",
+  "license": "MIT",
+  "type":"commonjs"
+}

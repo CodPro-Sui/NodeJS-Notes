@@ -17,4 +17,10 @@ for relative path:
 new URL(req.url,`http://${req.headers.host}`)
 if input is absolute, then no need of base
 else input is relative, then need of base.
+
+04
+Operating-System {import os from "node:os"}
+
+05
+Path-module {import path from "node:path"}
 ```
