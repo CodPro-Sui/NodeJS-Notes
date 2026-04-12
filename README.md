@@ -23,6 +23,29 @@ Operating-System {import os from "node:os"}
 
 05
 Path-module {import path from "node:path"}
+
+06
+Express Server {import express from "express"}
+
+intall:
+npm i express
+
+07:
+middleware in express
+app.use((req,res,next) =>{
+    //logic ,guard between sever and clients
+})
+
+08
+Headers:
+//req
+req.headers , get from req like req.headers["key"]
+//res
+res.set("key","value") multiple
+res.set({}) in obj
+
+now get from response
+res.get("key")
 ```
 
 ---
