@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All Users</title>
+<link rel="stylesheet" href="style/print.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>All Users</h1>
+
+    <table>
+        <thead>
+            <tr><th>#</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Age</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <% data.forEach(user => { %>
+                <tr><td><%= counter++ %></td>
+                    <td><%= user.name %></td>
+                    <td><%= user.email %></td>
+                    <td><%= user.age %></td>
+                </tr>
+            <% }) %>
+        </tbody>
+    </table>
+<div class="pagination">
+    <% if(hasPreviousPage){ %>
+    <button onclick="traver('<%= previousPage %>')">&laquo;</button>
+<%}else{%>
+<button disabled>&laquo;</button>
+<%} %>
+
+<% for(let i = 1; i <= pages; i++){ %>
+    <button onclick="traver('<%= i %>')" class="<%= i === page? 'active':'' %>"><%= i %></button>
+    <%}%>
+
+    <% if(hasNextPage){ %>
+    <button onclick="traver('<%= nextPage %>')">&raquo;</button>
+<%}else{%>
+<button disabled>&raquo;</button>
+<%} %>
+</div>
+
+</div>
+<script defer>
+function traver(path){
+    window.location.href = `/?page=${path}`
+}
+</script>
+</body>
+</html>

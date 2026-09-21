@@ -1,0 +1,36 @@
+<%-include('partials/header') %>
+<link rel="stylesheet" href="styles/register.css">
+<div class="register-box">
+    <h2>Create Account</h2>
+
+    <form action="/register" method="POST">
+
+        <div class="input-box">
+            <label>User ID</label>
+            <input
+                type="text"
+                name="userId"
+                placeholder="Enter User ID"
+                required
+            >
+        </div>
+        <span class="err"><%= errs?.userId?.msg || errs?.userId ||  "" %></span>
+
+        <div class="input-box">
+            <label>Password</label>
+            <input
+                type="password"
+                name="password"
+                placeholder="Enter Password"
+                required
+            >
+        </div>
+        <span class="err"><%= errs?.password?.msg || errs?.password ||  "" %></span>
+
+        <button type="submit" >Register</button>
+       
+       <p>Already have an account - <a href="/login">Login</a></p>
+    </form>
+</div>
+
+<%- include('partials/footer') %>

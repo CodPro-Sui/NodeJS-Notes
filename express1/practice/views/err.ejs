@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validation Errors</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: red;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin: 10px 0;
+            color: #d32f2f;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Validation Errors</h2>
+
+    <% if (errs.length > 0) { %>
+        <ul>
+            <% errs.forEach(err => { %>
+                <li>
+                    <strong><%= err.path %></strong> :
+                    <%= err.msg %>
+                </li>
+            <% }) %>
+        </ul>
+    <% } else { %>
+        <p>No errors found.</p>
+    <% } %>
+
+</div>
+
+</body>
+</html>

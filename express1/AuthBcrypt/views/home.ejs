@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodPro | Home</title>
+    <link rel="stylesheet" href="styles/home.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>CodPro</h2>
+
+        <ul>
+            <li><a href="/aboutme">About</a></li>
+            <li><% if(isAccess){ %>
+            <a href="/projects">Projects</a>
+            <% } else{ %>
+                <a href="/login">Login</a>
+             <% } %>
+            </li>
+            <li><% if(isAccess){ %>
+            <a href="/contact">Contact</a>
+            <% } else{ %>
+                <a href="/register">Register</a>
+             <% } %>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Hello, I'm <span>Naushad Ansari</span></h1>
+
+        <h3>Full Stack MERN Developer</h3>
+
+        <p>
+            I build fast, responsive, and modern web applications using
+            HTML, CSS, JavaScript, React, Node.js, Express.js, and MongoDB.
+            I enjoy creating real-world projects and continuously learning
+            new technologies.
+        </p>
+
+        <a href="/projects" class="btn">View Projects</a>
+        <a href="/contact" class="btn btn-outline">Hire Me</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="/images/engineer.png" alt="Profile">
+    </div>
+</section>
+
+</body>
+</html>

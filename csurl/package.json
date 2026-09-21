@@ -1,0 +1,39 @@
+{
+  "name": "protect-csrf",
+  "version": "1.0.0",
+  "description": "Simple CSRF protection middleware for Node.js and Express",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "csrf",
+    "csrf-protection",
+    "security",
+    "express",
+    "middleware",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "express": ">=4",
+    "express-session": ">=1"
+  },
+  "devDependencies": {
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "supertest": "^7.1.4"
+  }
+}
